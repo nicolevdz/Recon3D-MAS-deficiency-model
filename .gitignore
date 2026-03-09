@@ -172,12 +172,3 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
-
-# Content of the background folder
-Background
-
-# Large hmdb5.0_metabolites.xml file
-Recon3D/Data/Omics/hmdb5.0_metabolites.xml
-
-# Content of the results folder
-Recon3D/Data/Results

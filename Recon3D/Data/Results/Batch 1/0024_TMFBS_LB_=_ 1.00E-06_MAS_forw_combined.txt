@@ -1,0 +1,477 @@
+Run timestamp: 2025-11-29 13:39:17
+Running automation for:
+  notebook_name:        0024_TMFBS_LB_=_ 1.00E-06_MAS_forw_combined
+  medium:               true_medium_FBS, {'EX_HC02213_e': 1.2761740498668602e-08, 'EX_HC02214_e': 2.6166485112563545e-08, 'EX_HC02216_e': 2.6310215444202373e-08, 'EX_arachd_e': 3.519880174291939e-05, 'EX_arg__L_e': 0.0030259017187121, 'EX_avite1_e': 1.932038247397724e-06, 'EX_avite2_e': 1.959271362866134e-06, 'EX_bilirub_e': 5.175048414427499e-06, 'EX_bvite_e': 1.9970951343500366e-06, 'EX_ca2_e': 0.0162158379024449, 'EX_chol_e': 0.0003630242752965, 'EX_chsterol_e': 0.0006064663519728, 'EX_cl_e': 0.9805608993055556, 'EX_clpnd_e': 1.3155107722101188e-05, 'EX_crtn_e': 0.0002072742677317, 'EX_crtsl_e': 9.781227305737111e-09, 'EX_crvnc_e': 1.4221738077947228e-05, 'EX_cysi__L_e': 0.0300498524872912, 'EX_dlnlcg_e': 1.2088477366255144e-05, 'EX_fe3_e': 1.8724658073105784e-06, 'EX_fol_e': 0.0002480247140522, 'EX_glc__D_e': 0.1943718228031953, 'EX_gln__L_e': 0.0030115610626966, 'EX_gly_e': 0.0015226183127572, 'EX_gtocophe_e': 1.9970951343500366e-06, 'EX_h_e': 0.0071628491285403, 'EX_hco3_e': 0.333209422657952, 'EX_hdca_e': 8.177499394819656e-05, 'EX_hdcea_e': 4.622064875332849e-06, 'EX_his__L_e': 0.001512950859356, 'EX_ile__L_e': 0.0060633525478092, 'EX_inost_e': 0.0003025901718712, 'EX_k_e': 0.0488178823226821, 'EX_leu__L_e': 0.0060633525478092, 'EX_lnlc_e': 2.295794861154339e-05, 'EX_lnlnca_e': 2.295794861154339e-05, 'EX_lnlncg_e': 1.066630355846042e-06, 'EX_lys__L_e': 0.0060352683974824, 'EX_met__L_e': 0.0015231048777535, 'EX_na1_e': 1.28606897875817, 'EX_ncam_e': 6.861455307431615e-05, 'EX_ocdca_e': 6.684216896635197e-05, 'EX_ocdcea_e': 5.439814814814815e-05, 'EX_phe__L_e': 0.0030259017187121, 'EX_pi_e': 0.007706853969983, 'EX_pnto__R_e': 0.0001268721859114, 'EX_prgstrn_e': 1.9214475913822318e-10, 'EX_prostge1_e': 1.2610445412732994e-08, 'EX_prostge2_e': 1.26860929557008e-08, 'EX_prostgf2_e': 2.6310215444202373e-08, 'EX_pydxn_e': 0.0001468884350036, 'EX_pyr_e': 0.0075647542967804, 'EX_retinal_e': 2.394244734931009e-07, 'EX_retinol_e': 2.3760893246187366e-07, 'EX_ribflv_e': 8.047612563543937e-06, 'EX_ser__L_e': 0.0030259017187121, 'EX_so4_e': 0.0061502065177923, 'EX_thm_e': 8.978936698136045e-05, 'EX_thr__L_e': 0.0060390896574679, 'EX_thyox__L_e': 1.1801016702977487e-10, 'EX_tmndnc_e': 1.066630355846042e-06, 'EX_triodthy_e': 1.3843500363108204e-09, 'EX_trp__L_e': 0.0005933140810336, 'EX_tststerone_e': 1.0515008472524811e-09, 'EX_ttdca_e': 2.844347615589445e-06, 'EX_tyr__L_e': 0.0030091839143064, 'EX_urate_e': 0.0001304920116194, 'EX_urea_e': 0.0020152505446623, 'EX_vacc_e': 7.110869038973614e-06, 'EX_val__L_e': 0.0060776658194141}
+  lower_bound:          1e-06
+  MAS_directionality:   forward
+  objective_function:   0.0181818181818182*ACONTm - 0.0181818181818182*ACONTm_reverse_8079b + 0.0181818181818182*AKGDm - 0.0181818181818182*AKGDm_reverse_ec8eb + 0.1*ATPM - 0.1*ATPM_reverse_5b752 + 0.7*BIOMASS_maintenance - 0.7*BIOMASS_maintenance_reverse_5b3f9 + 0.0181818181818182*CSm - 0.0181818181818182*CSm_reverse_bb3a1 + 0.0181818181818182*FUMm - 0.0181818181818182*FUMm_reverse_5e620 + 0.0181818181818182*ICDHxm - 0.0181818181818182*ICDHxm_reverse_14a38 + 0.0181818181818182*MDHm - 0.0181818181818182*MDHm_reverse_80605 + 0.0181818181818182*PCm - 0.0181818181818182*PCm_reverse_a4da5 + 0.0181818181818182*PDHm - 0.0181818181818182*PDHm_reverse_31d17 + 0.0181818181818182*SUCD1m - 0.0181818181818182*SUCD1m_reverse_60ba1 - 0.0181818181818182*SUCOAS1m + 0.0181818181818182*SUCOAS1m_reverse_927c1 + 0.0181818181818182*SUCOASm - 0.0181818181818182*SUCOASm_reverse_87069
+------------------------------------------------------------
+
+
+
+Top memory-using variables:
+          Variable  Size (bytes)  Size (MB)
+objective_function      19842768  18.923538
+            medium          8536   0.008141
+     notebook_name            96   0.000092
+         objective            72   0.000069
+   timestamp_start            72   0.000069
+MAS_directionality            56   0.000053
+       lower_bound            24   0.000023
+------------------------------------------------------------
+
+
+1. Running pFBA for the unconstrained WT model
+Objective
+=========
+0.018181818181818184 ACONTm + 0.018181818181818184 PDHm + 0.018181818181818184 SUCD1m + 0.7 BIOMASS_maintenance + 0.018181818181818184 AKGDm + 0.018181818181818184 CSm + 0.1 ATPM + 0.018181818181818184 FUMm + 0.018181818181818184 ICDHxm + 0.018181818181818184 MDHm + 0.018181818181818184 PCm + -0.018181818181818184 SUCOAS1m + 0.018181818181818184 SUCOASm = 55.469315664406565
+
+Uptake
+------
+  Metabolite        Reaction      Flux  C-Number C-Flux
+    arachd_e     EX_arachd_e  3.52E-05        20  0.04%
+    arg__L_e     EX_arg__L_e  0.003026         6  1.08%
+      chol_e       EX_chol_e  0.000363         5  0.11%
+  chsterol_e   EX_chsterol_e 0.0006065        27  0.97%
+     clpnd_e      EX_clpnd_e 1.316E-05        22  0.02%
+     crtsl_e      EX_crtsl_e 9.781E-09        21  0.00%
+     crvnc_e      EX_crvnc_e 1.422E-05        22  0.02%
+   cysi__L_e    EX_cysi__L_e   0.03005         6 10.72%
+    dlnlcg_e     EX_dlnlcg_e 1.209E-05        20  0.01%
+    glc__D_e     EX_glc__D_e    0.1944         6 69.35%
+    gln__L_e     EX_gln__L_e  0.003012         5  0.90%
+       gly_e        EX_gly_e  0.001523         2  0.18%
+      hdca_e       EX_hdca_e 8.177E-05        16  0.08%
+     hdcea_e      EX_hdcea_e 4.622E-06        16  0.00%
+    his__L_e     EX_his__L_e  0.001513         6  0.54%
+         i_e          EX_i_e 1.384E-09         0  0.00%
+    ile__L_e     EX_ile__L_e  0.006063         6  2.16%
+     inost_e      EX_inost_e 0.0003026         6  0.11%
+    leu__L_e     EX_leu__L_e  0.006063         6  2.16%
+      lnlc_e       EX_lnlc_e 2.296E-05        18  0.02%
+    lnlnca_e     EX_lnlnca_e 2.296E-05        18  0.02%
+    lnlncg_e     EX_lnlncg_e 1.067E-06        18  0.00%
+    lys__L_e     EX_lys__L_e  0.006035         6  2.15%
+    met__L_e     EX_met__L_e  0.001523         5  0.45%
+        o2_e         EX_o2_e      1.75         0  0.00%
+     ocdca_e      EX_ocdca_e 6.684E-05        18  0.07%
+    ocdcea_e     EX_ocdcea_e  5.44E-05        18  0.06%
+    phe__L_e     EX_phe__L_e  0.003026         9  1.62%
+  prostge2_e   EX_prostge2_e 1.269E-08        20  0.00%
+  prostgf2_e   EX_prostgf2_e 2.631E-08        20  0.00%
+       pyr_e        EX_pyr_e  0.007565         3  1.35%
+   retinal_e    EX_retinal_e 2.394E-07        20  0.00%
+   retinol_e    EX_retinol_e 2.376E-07        20  0.00%
+    ser__L_e     EX_ser__L_e  0.003026         3  0.54%
+    thr__L_e     EX_thr__L_e  0.006039         4  1.44%
+    tmndnc_e     EX_tmndnc_e 1.067E-06        20  0.00%
+  triodthy_e   EX_triodthy_e 1.384E-09        15  0.00%
+    trp__L_e     EX_trp__L_e 0.0005933        11  0.39%
+tststerone_e EX_tststerone_e 1.052E-09        19  0.00%
+     ttdca_e      EX_ttdca_e 2.844E-06        14  0.00%
+    tyr__L_e     EX_tyr__L_e  0.003009         9  1.61%
+      vacc_e       EX_vacc_e 7.111E-06        18  0.01%
+    val__L_e     EX_val__L_e  0.006078         5  1.81%
+
+Secretion
+---------
+Metabolite      Reaction       Flux  C-Number C-Flux
+  4mptnl_e   EX_4mptnl_e -0.0006065         6  0.22%
+  CE1447_e   EX_CE1447_e   -3.9E-08        20  0.00%
+     co2_e      EX_co2_e     -1.606         1 95.49%
+ estrone_e  EX_estrone_e -0.0006065        18  0.65%
+     h2o_e      EX_h2o_e     -1.344         0  0.00%
+       h_e        EX_h_e   -0.03912         0  0.00%
+    hco3_e     EX_hco3_e   -0.03547         1  2.11%
+     nh4_e      EX_nh4_e    -0.1267         0  0.00%
+     ppa_e      EX_ppa_e  -0.007586         3  1.35%
+     so4_e      EX_so4_e   -0.06162         0  0.00%
+thyox__L_e EX_thyox__L_e -1.384E-09        15  0.00%
+    urea_e     EX_urea_e  -0.003026         1  0.18%
+
+
+
+Respiratory quotient: 0.918
+
+
+
+1.1. Visualising pFBA results for relevant pathways of the unconstrained WT model
+
+Pathway: MAS
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+MDH                      -999.372321         -1000.000000            -0.000001
+MDHm                     1000.000000             0.000001          1000.000000
+AKGMALtm                    0.000001             0.000001          1000.000000
+ASPGLUm                     0.000001             0.000001          1000.000000
+ASPTA                       0.000001             0.000001          1000.000000
+ASPTAm                     -0.061624         -1000.000000            -0.000001
+
+Pathway: Glycolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+HEX1                        0.000001             0.000001          1000.000000
+PGI                         0.000001             0.000001          1000.000000
+PFK                         0.000102             0.000001          1000.000000
+FBA                         0.000102             0.000001          1000.000000
+TPI                         0.194574             0.000001          1000.000000
+GAPD                        0.397194             0.000001          1000.000000
+PGK                        -0.397194         -1000.000000            -0.000001
+PGM                        -0.397194         -1000.000000            -0.000001
+ENO                         0.397194             0.000001          1000.000000
+PYK                         0.397194             0.000001          1000.000000
+
+Pathway: Anaerobic glycolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+LDH_D                       0.000000         -1000.000000          1000.000000
+LDH_L                       0.000000         -1000.000000          1000.000000
+
+Pathway: Glutaminolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+GLNtm                       0.003012             0.000000          1000.000000
+GLNtm_1                     0.000000             0.000000          1000.000000
+GLUN                        0.000000             0.000000          1000.000000
+GLUNm                       0.003012             0.000000          1000.000000
+GLUt2m                      8.240999         -1000.000000          1000.000000
+GDHm                        0.000000         -1000.000000          1000.000000
+GLUDym                      0.117049         -1000.000000          1000.000000
+
+Pathway: PPP
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+G6PDH2c                     0.000000             0.000000          1000.000000
+G6PDH2r                     0.000000         -1000.000000          1000.000000
+PGL                         0.000000             0.000000          1000.000000
+GND                         0.000000             0.000000          1000.000000
+RPE                         0.000000         -1000.000000          1000.000000
+RPI                        -0.000101         -1000.000000          1000.000000
+TKT1                        0.000101         -1000.000000          1000.000000
+TKT2                        0.000101         -1000.000000          1000.000000
+TALA                        0.000000         -1000.000000          1000.000000
+
+Pathway: TCA
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+PDHm                        0.486638             0.000001          1000.000000
+PCm                         0.000001             0.000001          1000.000000
+CSm                         0.546301             0.000001          1000.000000
+ACONTm                   1000.000000             0.000001          1000.000000
+ICDHxm                      0.546301             0.000001          1000.000000
+ICDHym                      0.000000             0.000000          1000.000000
+AKGDm                       0.553852             0.000001          1000.000000
+SUCOAS1m                   -0.559929         -1000.000000            -0.000001
+SUCOASm                     0.000000         -1000.000000             0.000000
+SUCD1m                      0.559929             0.000001          1000.000000
+FUMm                     1000.000000             0.000001          1000.000000
+MDHm                     1000.000000             0.000001          1000.000000
+
+Pathway: Beta oxidation (odd)
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+FAOXC7C5m                   0.000000             0.000000          1000.000000
+FAOXC5C3x                   0.000000             0.000000          1000.000000
+MMCDm                       0.000000             0.000000          1000.000000
+MMEm                        0.000000         -1000.000000          1000.000000
+MMMm                        0.006078         -1000.000000          1000.000000
+SUCOASm                     0.000000         -1000.000000             0.000000
+
+Pathway: Beta oxidation (even)
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+FACOAL80                    0.000000             0.000000          1000.000000
+FAOXC8C6m                   0.000000             0.000000          1000.000000
+FAOXC6C4m                   0.000000             0.000000          1000.000000
+FAOXC4020m                  0.000340             0.000000          1000.000000
+
+Pathway: Oxidative phosphorylation
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+NADH2_u10mi                 2.750869             0.000001          1000.000000
+FADH2ETC                    0.560343             0.000001          1000.000000
+CYOR_u10mi                  3.336045             0.000001          1000.000000
+CYOOm2i                     1.668022             0.000001          1000.000000
+ATPS4mi                     7.754936             0.000001          1000.000000
+
+Pathway: TAG synthesis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+GPAM_hs_1                   0.000000             0.000000          1000.000000
+AGPAT1_1                    0.000000             0.000000          1000.000000
+AGPAT4                      0.000000             0.000000          1000.000000
+PPAP                        0.000000             0.000000          1000.000000
+MOGAT                       0.000000             0.000000          1000.000000
+DGAT                        0.000000             0.000000          1000.000000
+
+
+
+1.3. Testing arginine synthesis in the unconstrained WT model
+Arginine synthesis flux: 4.323882653189104
+Arginine synthesis bounds: (0, 1000.0)
+
+
+
+1.4. Calculate ATP yield for the unconstrained WT model under different conditions and sources.
+Error during calculating ATP yield for WT model under aerobic glucose condition.
+
+
+Error during calculating ATP yield for WT model under anaerobic glucose condition.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 106.00 ATP.
+NADH efficiency: 2.30 ATP per NADH molecule.
+FADH2 efficiency: 2.30 ATP per FADH2 molecule.
+
+
+Error during calculating ATP yield for WT model under aerobic palmitate condition with ATPM as objective.
+
+
+
+
+
+
+2. Running pFBA for the unconstrained KO model
+Objective
+=========
+0.018181818181818184 ACONTm + 0.018181818181818184 PDHm + 0.018181818181818184 SUCD1m + 0.7 BIOMASS_maintenance + 0.018181818181818184 AKGDm + 0.018181818181818184 CSm + 0.1 ATPM + 0.018181818181818184 FUMm + 0.018181818181818184 ICDHxm + 0.018181818181818184 MDHm + 0.018181818181818184 PCm + -0.018181818181818184 SUCOAS1m + 0.018181818181818184 SUCOASm = 37.28749748214642
+
+Uptake
+------
+  Metabolite        Reaction      Flux  C-Number C-Flux
+    arachd_e     EX_arachd_e  3.52E-05        20  0.04%
+    arg__L_e     EX_arg__L_e  0.003026         6  1.08%
+      chol_e       EX_chol_e  0.000363         5  0.11%
+  chsterol_e   EX_chsterol_e 0.0006065        27  0.97%
+     clpnd_e      EX_clpnd_e 1.316E-05        22  0.02%
+     crtsl_e      EX_crtsl_e 9.781E-09        21  0.00%
+     crvnc_e      EX_crvnc_e 1.422E-05        22  0.02%
+   cysi__L_e    EX_cysi__L_e   0.03005         6 10.72%
+    dlnlcg_e     EX_dlnlcg_e 1.209E-05        20  0.01%
+    glc__D_e     EX_glc__D_e    0.1944         6 69.35%
+    gln__L_e     EX_gln__L_e  0.003012         5  0.90%
+       gly_e        EX_gly_e  0.001523         2  0.18%
+      hdca_e       EX_hdca_e 8.177E-05        16  0.08%
+     hdcea_e      EX_hdcea_e 4.622E-06        16  0.00%
+    his__L_e     EX_his__L_e  0.001513         6  0.54%
+    ile__L_e     EX_ile__L_e  0.006063         6  2.16%
+     inost_e      EX_inost_e 0.0003026         6  0.11%
+    leu__L_e     EX_leu__L_e  0.006063         6  2.16%
+      lnlc_e       EX_lnlc_e 2.296E-05        18  0.02%
+    lnlnca_e     EX_lnlnca_e 2.296E-05        18  0.02%
+    lnlncg_e     EX_lnlncg_e 1.067E-06        18  0.00%
+    lys__L_e     EX_lys__L_e  0.006035         6  2.15%
+    met__L_e     EX_met__L_e  0.001523         5  0.45%
+        o2_e         EX_o2_e      1.75         0  0.00%
+     ocdca_e      EX_ocdca_e 6.684E-05        18  0.07%
+    ocdcea_e     EX_ocdcea_e  5.44E-05        18  0.06%
+    phe__L_e     EX_phe__L_e  0.003026         9  1.62%
+  prostge2_e   EX_prostge2_e 1.269E-08        20  0.00%
+  prostgf2_e   EX_prostgf2_e 2.631E-08        20  0.00%
+       pyr_e        EX_pyr_e  0.007565         3  1.35%
+   retinal_e    EX_retinal_e 2.394E-07        20  0.00%
+   retinol_e    EX_retinol_e 2.376E-07        20  0.00%
+    ser__L_e     EX_ser__L_e  0.003026         3  0.54%
+    thr__L_e     EX_thr__L_e  0.006039         4  1.44%
+    tmndnc_e     EX_tmndnc_e 1.067E-06        20  0.00%
+    trp__L_e     EX_trp__L_e 0.0005933        11  0.39%
+tststerone_e EX_tststerone_e 1.052E-09        19  0.00%
+     ttdca_e      EX_ttdca_e 2.844E-06        14  0.00%
+    tyr__L_e     EX_tyr__L_e  0.003009         9  1.61%
+      vacc_e       EX_vacc_e 7.111E-06        18  0.01%
+    val__L_e     EX_val__L_e  0.006078         5  1.81%
+
+Secretion
+---------
+ Metabolite       Reaction       Flux  C-Number C-Flux
+   4mptnl_e    EX_4mptnl_e -0.0006065         6  0.22%
+   CE1447_e    EX_CE1447_e   -3.9E-08        20  0.00%
+andrstndn_e EX_andrstndn_e -1.244E-09        19  0.00%
+      co2_e       EX_co2_e     -1.606         1 95.49%
+  estrone_e   EX_estrone_e -0.0006065        18  0.65%
+      h2o_e       EX_h2o_e     -1.344         0  0.00%
+        h_e         EX_h_e   -0.03912         0  0.00%
+     hco3_e      EX_hco3_e   -0.03547         1  2.11%
+      nh4_e       EX_nh4_e    -0.1267         0  0.00%
+      ppa_e       EX_ppa_e  -0.007586         3  1.35%
+      so4_e       EX_so4_e   -0.06162         0  0.00%
+     urea_e      EX_urea_e  -0.003026         1  0.18%
+
+
+
+Respiratory quotient: 0.918
+
+
+
+2.1. Visualising pFBA results for relevant pathways of the unconstrained KO model
+
+Pathway: MAS
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+MDH                        -0.000001         -1000.000000            -0.000001
+MDHm                        0.000000             0.000000             0.000000
+AKGMALtm                    0.000001             0.000001          1000.000000
+ASPGLUm                     0.000001             0.000001          1000.000000
+ASPTA                       0.000001             0.000001          1000.000000
+ASPTAm                     -0.000001         -1000.000000            -0.000001
+
+Pathway: Glycolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+HEX1                        0.194372             0.000001          1000.000000
+PGI                         0.194372             0.000001          1000.000000
+PFK                         0.000001             0.000001          1000.000000
+FBA                         0.194473             0.000001          1000.000000
+TPI                         0.194574             0.000001          1000.000000
+GAPD                        0.397194             0.000001          1000.000000
+PGK                        -0.397194         -1000.000000            -0.000001
+PGM                        -0.397194         -1000.000000            -0.000001
+ENO                         0.397194             0.000001          1000.000000
+PYK                         0.202622             0.000001          1000.000000
+
+Pathway: Anaerobic glycolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+LDH_D                       0.000000         -1000.000000          1000.000000
+LDH_L                      -0.374210         -1000.000000          1000.000000
+
+Pathway: Glutaminolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+GLNtm                       0.003012             0.000000          1000.000000
+GLNtm_1                     0.000000             0.000000          1000.000000
+GLUN                        0.000000             0.000000          1000.000000
+GLUNm                       0.003012             0.000000          1000.000000
+GLUt2m                      8.240999         -1000.000000          1000.000000
+GDHm                        0.178671         -1000.000000          1000.000000
+GLUDym                      0.000000         -1000.000000          1000.000000
+
+Pathway: PPP
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+G6PDH2c                     0.000000             0.000000          1000.000000
+G6PDH2r                     0.000000         -1000.000000          1000.000000
+PGL                         0.000000             0.000000          1000.000000
+GND                         0.000000             0.000000          1000.000000
+RPE                         0.000000         -1000.000000          1000.000000
+RPI                        -0.000101         -1000.000000          1000.000000
+TKT1                        0.000101         -1000.000000          1000.000000
+TKT2                        0.000101         -1000.000000          1000.000000
+TALA                        0.000000         -1000.000000          1000.000000
+
+Pathway: TCA
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+PDHm                        0.486638             0.000001          1000.000000
+PCm                         0.000001             0.000001          1000.000000
+CSm                         0.546301             0.000001          1000.000000
+ACONTm                   1000.000000             0.000001          1000.000000
+ICDHxm                      0.546301             0.000001          1000.000000
+ICDHym                      0.000000             0.000000          1000.000000
+AKGDm                       0.553852             0.000001          1000.000000
+SUCOAS1m                   -0.559929         -1000.000000            -0.000001
+SUCOASm                     0.000000         -1000.000000             0.000000
+SUCD1m                      0.559929             0.000001          1000.000000
+FUMm                     1000.000000             0.000001          1000.000000
+MDHm                        0.000000             0.000000             0.000000
+
+Pathway: Beta oxidation (odd)
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+FAOXC7C5m                   0.000000             0.000000          1000.000000
+FAOXC5C3x                   0.000000             0.000000          1000.000000
+MMCDm                       0.000000             0.000000          1000.000000
+MMEm                        0.000000         -1000.000000          1000.000000
+MMMm                        0.006078         -1000.000000          1000.000000
+SUCOASm                     0.000000         -1000.000000             0.000000
+
+Pathway: Beta oxidation (even)
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+FACOAL80                    0.000000             0.000000          1000.000000
+FAOXC8C6m                   0.000000             0.000000          1000.000000
+FAOXC6C4m                   0.000000             0.000000          1000.000000
+FAOXC4020m                  0.000340             0.000000          1000.000000
+
+Pathway: Oxidative phosphorylation
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+NADH2_u10mi                 2.750869             0.000001          1000.000000
+FADH2ETC                    0.560343             0.000001          1000.000000
+CYOR_u10mi                  3.336045             0.000001          1000.000000
+CYOOm2i                     1.668022             0.000001          1000.000000
+ATPS4mi                     7.754936             0.000001          1000.000000
+
+Pathway: TAG synthesis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+GPAM_hs_1                   0.000000             0.000000          1000.000000
+AGPAT1_1                    0.000000             0.000000          1000.000000
+AGPAT4                      0.000000             0.000000          1000.000000
+PPAP                        0.000000             0.000000          1000.000000
+MOGAT                       0.000000             0.000000          1000.000000
+DGAT                        0.000000             0.000000          1000.000000
+
+
+
+2.3. Testing arginine synthesis in the unconstrained KO model
+Arginine synthesis flux: 4.32388289079806
+Arginine synthesis bounds: (0, 1000.0)
+
+
+
+2.4. Calculate ATP yield for the unconstrained KO model under different conditions and sources.
+Error during calculating ATP yield for KO model under aerobic glucose condition.
+
+
+Error during calculating ATP yield for KO model under anaerobic glucose condition.
+
+
+Error during calculating ATP yield for KO model under aerobic palmitate condition with ATPS4mi as objective.
+
+
+Error during calculating ATP yield for KO model under aerobic palmitate condition with ATPM as objective.
+
+
+
+
+
+
+3. Evaluating results for known biomarkers of MDH2 deficiency in the unconstrained models
+3.1. P-optimisation method
+
+                Biomarker                   WT flux                   KO flux                Change (%)          In vitro/In vivo                 In silico
+                 L-Malate                 -0.000000                 -0.000000                       NaN                 increased                 unchanged
+                L-Lactate                  0.000099                  0.000099                      0.04                 increased                 increased
+                 L-Serine                  0.000000                  0.000000                       NaN                 decreased                 unchanged
+                 Fumarate                 -0.000000                 -0.000000                       NaN                 increased                 unchanged
+                Succinate                  0.000337                  0.000338                      0.30                 increased                 increased
+     Glycerol 3-phosphate                  0.000000                  0.000000                       NaN                 increased                 unchanged
+
+Predictive capacity (metabolite markers): 33.33%
+
+                         Biomarker                   WT flux                   KO flux                Change (%)          In vitro/In vivo                 In silico
+           L-Lactate dehydrogenase                       0.0                       0.0                       NaN                 increased                 unchanged
+    Phosphoglycerate dehydrogenase                       0.0                       0.0                       NaN                 decreased                 unchanged
+Glycerol 3-phosphate dehydrogenase                       0.0                       0.0                       NaN                 increased                 unchanged
+
+
+
+3.2. DE-optimisation method
+
+                Biomarker                  Reaction                   WT flux                   KO flux                Change (%)          In vitro/In vivo                 In silico
+                 L-Malate               EX_mal__L_e                  0.518356                  0.518356                      -0.0                 increased                 decreased
+                L-Lactate               DM_lac__L_c                  0.518356                  0.518356                      -0.0                 increased                 unchanged
+                 L-Serine               DM_ser__L_c                  0.126783                  0.126783                       0.0                 decreased                 unchanged
+                 Fumarate                  EX_fum_e                  0.518356                  0.518356                      -0.0                 increased                 unchanged
+                Succinate                 EX_succ_e                  0.357803                  0.357803                      -0.0                 increased                 unchanged
+     Glycerol 3-phosphate                  DM_g3p_c                  0.007799                  0.007799                       0.0                 increased                 unchanged
+
+Predictive capacity: 0.00%
+
+
+
+
+
+
+Finished running automation for 0024_TMFBS_LB_=_ 1.00E-06_MAS_forw_combined at 2025-11-29 13:41:21.

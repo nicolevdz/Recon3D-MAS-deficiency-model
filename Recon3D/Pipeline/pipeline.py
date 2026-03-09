@@ -398,7 +398,7 @@ true_medium = dict(zip(true_medium["BiGG Reaction ID"], true_medium["Flux"]))
 true_medium_FBS = dict(zip(true_medium_FBS["BiGG Reaction ID"], true_medium_FBS["Flux"]))
 infinite_medium = dict(zip(infinite_medium["BiGG Reaction ID"], infinite_medium["Flux"]))
 
-results_overview = pandas.read_csv("Recon3D/Data/Results/results_overview_reduced.csv", delimiter = ",")
+results_overview = pandas.read_csv("Recon3D/Data/Results/results_overview.csv", delimiter = ",")
 
 biomass_rxn = recon3d.reactions.get_by_id("BIOMASS_maintenance")
 ATP_hydrolysis_rxn = recon3d.reactions.get_by_id("ATPM")
@@ -466,7 +466,7 @@ for idx, row in results_overview.iterrows():
                 )
 
         results_overview.at[idx, "Status"] = "Completed"
-        results_overview.to_csv("Recon3D/Data/Results/results_overview_reduced.csv", index = False)
+        results_overview.to_csv("Recon3D/Data/Results/results_overview.csv", index = False)
 
     except Exception as e:
         print(f"Error in {row['File_name']}: {e}", file = sys.__stdout__)

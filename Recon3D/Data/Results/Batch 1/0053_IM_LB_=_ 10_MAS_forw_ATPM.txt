@@ -1,0 +1,407 @@
+Run timestamp: 2025-11-29 14:39:42
+Running automation for:
+  notebook_name:        0053_IM_LB_=_ 10_MAS_forw_ATPM
+  medium:               infinite_medium, {'EX_arg__L_e': 1000, 'EX_ca2_e': 1000, 'EX_chol_e': 1000, 'EX_cl_e': 1000, 'EX_cysi__L_e': 1000, 'EX_fe3_e': 1000, 'EX_fol_e': 1000, 'EX_glc__D_e': 1000, 'EX_gln__L_e': 1000, 'EX_gly_e': 1000, 'EX_h_e': 1000, 'EX_hco3_e': 1000, 'EX_his__L_e': 1000, 'EX_ile__L_e': 1000, 'EX_inost_e': 1000, 'EX_k_e': 1000, 'EX_leu__L_e': 1000, 'EX_lys__L_e': 1000, 'EX_met__L_e': 1000, 'EX_na1_e': 1000, 'EX_ncam_e': 1000, 'EX_phe__L_e': 1000, 'EX_pi_e': 1000, 'EX_pnto__R_e': 1000, 'EX_pydxn_e': 1000, 'EX_pyr_e': 1000, 'EX_ribflv_e': 1000, 'EX_ser__L_e': 1000, 'EX_so4_e': 1000, 'EX_thm_e': 1000, 'EX_thr__L_e': 1000, 'EX_trp__L_e': 1000, 'EX_tyr__L_e': 1000, 'EX_val__L_e': 1000, 'EX_lnlnca_e': 1000, 'EX_lnlc_e': 1000}
+  lower_bound:          10.0
+  MAS_directionality:   forward
+  objective_function:   ATPM: atp_c + h2o_c --> adp_c + h_c + pi_c
+------------------------------------------------------------
+
+
+
+Top memory-using variables:
+          Variable  Size (bytes)  Size (MB)
+objective_function      47313576  45.121742
+            medium          4736   0.004517
+     notebook_name            80   0.000076
+   timestamp_start            72   0.000069
+MAS_directionality            56   0.000053
+         objective            56   0.000053
+       lower_bound            24   0.000023
+------------------------------------------------------------
+
+
+1. Running pFBA for the unconstrained WT model
+Objective
+=========
+1.0 ATPM = 1000.0
+
+Uptake
+------
+Metabolite    Reaction   Flux  C-Number C-Flux
+  glc__D_e EX_glc__D_e  481.8         6 99.07%
+  gln__L_e EX_gln__L_e 0.9848         5  0.17%
+  his__L_e EX_his__L_e  2.424         6  0.50%
+      o2_e     EX_o2_e  33.48         0  0.00%
+  ser__L_e EX_ser__L_e  2.576         3  0.26%
+
+Secretion
+---------
+Metabolite    Reaction    Flux  C-Number C-Flux
+     co2_e    EX_co2_e -0.3788         1  0.01%
+     h2o_e    EX_h2o_e  -33.33         0  0.00%
+       h_e      EX_h_e    -935         0  0.00%
+    hco3_e   EX_hco3_e  -3.409         1  0.12%
+  lac__D_e EX_lac__D_e  -932.4         3 95.86%
+  mal__L_e EX_mal__L_e     -25         4  3.43%
+     nh4_e    EX_nh4_e      -5         0  0.00%
+     orn_e    EX_orn_e  -3.409         5  0.58%
+
+
+
+Respiratory quotient: 0.011
+
+
+
+1.1. Visualising pFBA results for relevant pathways of the unconstrained WT model
+
+Pathway: MAS
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+MDH                       -28.787879         -1000.000000           -10.000000
+MDHm                       10.000000            10.000000          1000.000000
+AKGMALtm                   13.787879            10.000000          1000.000000
+ASPGLUm                    10.000000            10.000000          1000.000000
+ASPTA                      10.000000            10.000000          1000.000000
+ASPTAm                    -10.000000         -1000.000000           -10.000000
+
+Pathway: Glycolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+HEX1                      481.818182            10.000000          1000.000000
+PGI                       481.818182            10.000000          1000.000000
+PFK                       481.818182            10.000000          1000.000000
+FBA                       481.818182            10.000000          1000.000000
+TPI                       481.818182            10.000000          1000.000000
+GAPD                      967.424242            10.000000          1000.000000
+PGK                      -967.424242         -1000.000000           -10.000000
+PGM                      -967.424242         -1000.000000           -10.000000
+ENO                       967.424242            10.000000          1000.000000
+PYK                       967.424242            10.000000          1000.000000
+
+Pathway: Anaerobic glycolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+LDH_D                    -932.424242         -1000.000000          1000.000000
+LDH_L                       0.000000         -1000.000000          1000.000000
+
+Pathway: Glutaminolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+GLNtm                       0.984848             0.000000          1000.000000
+GLNtm_1                     0.000000             0.000000          1000.000000
+GLUN                        0.000000             0.000000          1000.000000
+GLUNm                       0.984848             0.000000          1000.000000
+GLUt2m                      6.212121         -1000.000000          1000.000000
+GDHm                        0.378788         -1000.000000          1000.000000
+GLUDym                      0.000000         -1000.000000          1000.000000
+
+Pathway: PPP
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+G6PDH2c                     0.000000             0.000000          1000.000000
+G6PDH2r                     0.000000         -1000.000000          1000.000000
+PGL                         0.000000             0.000000          1000.000000
+GND                         0.000000             0.000000          1000.000000
+RPE                         0.000000         -1000.000000          1000.000000
+RPI                         0.000000         -1000.000000          1000.000000
+TKT1                        0.000000         -1000.000000          1000.000000
+TKT2                        0.000000         -1000.000000          1000.000000
+TALA                        0.000000         -1000.000000          1000.000000
+
+Pathway: TCA
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+PDHm                       10.000000            10.000000          1000.000000
+PCm                        28.787879            10.000000          1000.000000
+CSm                        10.000000            10.000000          1000.000000
+ACONTm                     10.000000            10.000000          1000.000000
+ICDHxm                     10.000000            10.000000          1000.000000
+ICDHym                      0.000000             0.000000          1000.000000
+AKGDm                      10.000000            10.000000          1000.000000
+SUCOAS1m                  -10.000000         -1000.000000           -10.000000
+SUCOASm                     0.000000         -1000.000000             0.000000
+SUCD1m                     10.000000            10.000000          1000.000000
+FUMm                       10.000000            10.000000          1000.000000
+MDHm                       10.000000            10.000000          1000.000000
+
+Pathway: Beta oxidation (odd)
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+FAOXC7C5m                   0.000000             0.000000          1000.000000
+FAOXC5C3x                   0.000000             0.000000          1000.000000
+MMCDm                       0.000000             0.000000          1000.000000
+MMEm                        0.000000         -1000.000000          1000.000000
+MMMm                        0.000000         -1000.000000          1000.000000
+SUCOASm                     0.000000         -1000.000000             0.000000
+
+Pathway: Beta oxidation (even)
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+FACOAL80                    0.000000             0.000000          1000.000000
+FAOXC8C6m                   0.000000             0.000000          1000.000000
+FAOXC6C4m                   0.000000             0.000000          1000.000000
+FAOXC4020m                  0.000000             0.000000          1000.000000
+
+Pathway: Oxidative phosphorylation
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+NADH2_u10mi                14.545455            10.000000          1000.000000
+FADH2ETC                   10.000000            10.000000          1000.000000
+CYOR_u10mi                 24.545455            10.000000          1000.000000
+CYOOm2i                    12.272727            10.000000          1000.000000
+ATPS4mi                    51.363636            10.000000          1000.000000
+
+Pathway: TAG synthesis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+GPAM_hs_1                   0.000000             0.000000          1000.000000
+AGPAT1_1                    0.000000             0.000000          1000.000000
+AGPAT4                      0.000000             0.000000          1000.000000
+PPAP                        0.000000             0.000000          1000.000000
+MOGAT                       0.000000             0.000000          1000.000000
+DGAT                        0.000000             0.000000          1000.000000
+
+
+
+1.3. Testing arginine synthesis in the unconstrained WT model
+Arginine synthesis flux: 1000.0000000000011
+Arginine synthesis bounds: (0, 1000.0)
+
+
+
+1.4. Calculate ATP yield for the unconstrained WT model under different conditions and sources.
+ATP yield from source 'EX_glc__D_e' under aerobic conditions: 19.49 ATP.
+NADH efficiency: 2.07 ATP per NADH molecule.
+FADH2 efficiency: 2.07 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_glc__D_e' under anaerobic conditions: 0.00 ATP.
+NADH efficiency: 2.00 ATP per NADH molecule.
+FADH2 efficiency: 2.00 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 47.69 ATP.
+NADH efficiency: 2.07 ATP per NADH molecule.
+FADH2 efficiency: 2.07 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 16.79 ATP.
+NADH efficiency: 2.07 ATP per NADH molecule.
+FADH2 efficiency: 2.07 ATP per FADH2 molecule.
+
+
+
+
+
+
+2. Running pFBA for the unconstrained KO model
+Objective
+=========
+1.0 ATPM = 1000.0
+
+Uptake
+------
+Metabolite    Reaction  Flux  C-Number C-Flux
+  glc__D_e EX_glc__D_e 477.9         6 98.96%
+  his__L_e EX_his__L_e 1.691         6  0.35%
+      o2_e     EX_o2_e 32.08         0  0.00%
+  ser__L_e EX_ser__L_e 6.696         3  0.69%
+
+Secretion
+---------
+Metabolite    Reaction   Flux  C-Number C-Flux
+     h2o_e    EX_h2o_e -25.77         0  0.00%
+       h_e      EX_h_e -937.1         0  0.00%
+    hco3_e   EX_hco3_e -7.542         1  0.26%
+  lac__L_e EX_lac__L_e -931.7         3 96.46%
+  mal__L_e EX_mal__L_e -21.61         4  2.98%
+     nh4_e    EX_nh4_e -8.387         0  0.00%
+     orn_e    EX_orn_e -1.691         5  0.29%
+
+
+
+Respiratory quotient: -0.000
+
+
+
+2.1. Visualising pFBA results for relevant pathways of the unconstrained KO model
+
+Pathway: MAS
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+MDH                       -19.154616         -1000.000000           -10.000000
+MDHm                        0.000000             0.000000             0.000000
+AKGMALtm                   10.000000            10.000000          1000.000000
+ASPGLUm                    10.000000            10.000000          1000.000000
+ASPTA                      10.000000            10.000000          1000.000000
+ASPTAm                    -10.000000         -1000.000000           -10.000000
+
+Pathway: Glycolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+HEX1                      477.880979            10.000000          1000.000000
+PGI                       477.880979            10.000000          1000.000000
+PFK                       477.880979            10.000000          1000.000000
+FBA                       477.880979            10.000000          1000.000000
+TPI                       477.880979            10.000000          1000.000000
+GAPD                      963.303671            10.000000          1000.000000
+PGK                      -963.303671         -1000.000000           -10.000000
+PGM                      -963.303671         -1000.000000           -10.000000
+ENO                       963.303671            10.000000          1000.000000
+PYK                       963.303671            10.000000          1000.000000
+
+Pathway: Anaerobic glycolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+LDH_D                       0.000000         -1000.000000          1000.000000
+LDH_L                    -934.916574         -1000.000000          1000.000000
+
+Pathway: Glutaminolysis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+GLNtm                       0.000000             0.000000          1000.000000
+GLNtm_1                     0.000000             0.000000          1000.000000
+GLUN                        0.000000             0.000000          1000.000000
+GLUNm                       0.000000             0.000000          1000.000000
+GLUt2m                      9.232481         -1000.000000          1000.000000
+GDHm                        5.850945         -1000.000000          1000.000000
+GLUDym                      0.000000         -1000.000000          1000.000000
+
+Pathway: PPP
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+G6PDH2c                     0.000000             0.000000          1000.000000
+G6PDH2r                     0.000000         -1000.000000          1000.000000
+PGL                         0.000000             0.000000          1000.000000
+GND                         0.000000             0.000000          1000.000000
+RPE                         0.000000         -1000.000000          1000.000000
+RPI                         0.000000         -1000.000000          1000.000000
+TKT1                        0.000000         -1000.000000          1000.000000
+TKT2                        0.000000         -1000.000000          1000.000000
+TALA                        0.000000         -1000.000000          1000.000000
+
+Pathway: TCA
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+PDHm                       10.000000            10.000000          1000.000000
+PCm                        29.154616            10.000000          1000.000000
+CSm                        10.000000            10.000000          1000.000000
+ACONTm                     10.000000            10.000000          1000.000000
+ICDHxm                     10.000000            10.000000          1000.000000
+ICDHym                      0.000000             0.000000          1000.000000
+AKGDm                      10.000000            10.000000          1000.000000
+SUCOAS1m                  -10.000000         -1000.000000           -10.000000
+SUCOASm                     0.000000         -1000.000000             0.000000
+SUCD1m                     10.000000            10.000000          1000.000000
+FUMm                       10.000000            10.000000          1000.000000
+MDHm                        0.000000             0.000000             0.000000
+
+Pathway: Beta oxidation (odd)
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+FAOXC7C5m                   0.000000             0.000000          1000.000000
+FAOXC5C3x                   0.000000             0.000000          1000.000000
+MMCDm                       0.000000             0.000000          1000.000000
+MMEm                        0.000000         -1000.000000          1000.000000
+MMMm                        0.000000         -1000.000000          1000.000000
+SUCOASm                     0.000000         -1000.000000             0.000000
+
+Pathway: Beta oxidation (even)
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+FACOAL80                    0.000000             0.000000          1000.000000
+FAOXC8C6m                   0.000000             0.000000          1000.000000
+FAOXC6C4m                   0.000000             0.000000          1000.000000
+FAOXC4020m                  0.000000             0.000000          1000.000000
+
+Pathway: Oxidative phosphorylation
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+NADH2_u10mi                15.695217            10.000000          1000.000000
+FADH2ETC                   10.000000            10.000000          1000.000000
+CYOR_u10mi                 25.695217            10.000000          1000.000000
+CYOOm2i                    14.460512            10.000000          1000.000000
+ATPS4mi                    55.850945            10.000000          1000.000000
+
+Pathway: TAG synthesis
+Reaction                        Flux          Lower bound          Upper bound
+---------------------------------------------------------------------------
+GPAM_hs_1                   0.000000             0.000000          1000.000000
+AGPAT1_1                    0.000000             0.000000          1000.000000
+AGPAT4                      0.000000             0.000000          1000.000000
+PPAP                        0.000000             0.000000          1000.000000
+MOGAT                       0.000000             0.000000          1000.000000
+DGAT                        0.000000             0.000000          1000.000000
+
+
+
+2.3. Testing arginine synthesis in the unconstrained KO model
+Arginine synthesis flux: 1000.0000000000009
+Arginine synthesis bounds: (0, 1000.0)
+
+
+
+2.4. Calculate ATP yield for the unconstrained KO model under different conditions and sources.
+ATP yield from source 'EX_glc__D_e' under aerobic conditions: 0.00 ATP.
+NADH efficiency: 2.15 ATP per NADH molecule.
+FADH2 efficiency: 2.15 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_glc__D_e' under anaerobic conditions: 0.00 ATP.
+NADH efficiency: 2.00 ATP per NADH molecule.
+FADH2 efficiency: 2.00 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 50.94 ATP.
+NADH efficiency: 0.50 ATP per NADH molecule.
+FADH2 efficiency: 0.50 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 0.00 ATP.
+NADH efficiency: 2.66 ATP per NADH molecule.
+FADH2 efficiency: 2.66 ATP per FADH2 molecule.
+
+
+
+
+
+
+3. Evaluating results for known biomarkers of MDH2 deficiency in the unconstrained models
+3.1. P-optimisation method
+
+                Biomarker                   WT flux                   KO flux                Change (%)          In vitro/In vivo                 In silico
+                 L-Malate                  0.000000                  0.000000                       NaN                 increased                 unchanged
+                L-Lactate                352.075712                627.238063                     78.15                 increased                 increased
+                 L-Serine                  0.000000                  0.000000                       NaN                 decreased                 unchanged
+                 Fumarate                  0.000000                  0.000000                       NaN                 increased                 unchanged
+                Succinate                807.554416                807.714542                      0.02                 increased                 increased
+     Glycerol 3-phosphate                  0.000000                  0.000000                       NaN                 increased                 unchanged
+
+Predictive capacity (metabolite markers): 33.33%
+
+                         Biomarker                   WT flux                   KO flux                Change (%)          In vitro/In vivo                 In silico
+           L-Lactate dehydrogenase               -616.961743                   -1000.0                    -62.08                 increased                 increased
+    Phosphoglycerate dehydrogenase                  0.000000                       0.0                       NaN                 decreased                 unchanged
+Glycerol 3-phosphate dehydrogenase                  0.000000                       0.0                       NaN                 increased                 unchanged
+
+
+
+3.2. DE-optimisation method
+
+                Biomarker                  Reaction                   WT flux                   KO flux                Change (%)          In vitro/In vivo                 In silico
+                 L-Malate               EX_mal__L_e                    1000.0                    1000.0                       0.0                 increased                 unchanged
+                L-Lactate               DM_lac__L_c                    1000.0                    1000.0                       0.0                 increased                 unchanged
+                 L-Serine               DM_ser__L_c                    1000.0                    1000.0                       0.0                 decreased                 unchanged
+                 Fumarate                  EX_fum_e                    1000.0                    1000.0                       0.0                 increased                 unchanged
+                Succinate                 EX_succ_e                    1000.0                    1000.0                       0.0                 increased                 unchanged
+     Glycerol 3-phosphate                  DM_g3p_c                    1000.0                    1000.0                       0.0                 increased                 unchanged
+
+Predictive capacity: 0.00%
+
+
+
+
+
+
+Finished running automation for 0053_IM_LB_=_ 10_MAS_forw_ATPM at 2025-11-29 14:42:17.

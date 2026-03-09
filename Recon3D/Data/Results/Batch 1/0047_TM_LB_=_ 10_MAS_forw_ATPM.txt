@@ -1,0 +1,108 @@
+Run timestamp: 2025-11-29 14:31:08
+Running automation for:
+  notebook_name:        0047_TM_LB_=_ 10_MAS_forw_ATPM
+  medium:               true_medium, {'EX_arg__L_e': 0.0030259017187121, 'EX_ca2_e': 0.0136491167695473, 'EX_chol_e': 0.0003630242752965, 'EX_cl_e': 0.902643930048717, 'EX_cysi__L_e': 0.0300498524872912, 'EX_fe3_e': 1.8724658073105784e-06, 'EX_fol_e': 0.0002480247140522, 'EX_glc__D_e': 0.189118857419511, 'EX_gln__L_e': 0.0030115610626966, 'EX_gly_e': 0.0015226183127572, 'EX_h_e': 0.0071628491285403, 'EX_hco3_e': 0.333209422657952, 'EX_his__L_e': 0.001512950859356, 'EX_ile__L_e': 0.0060633525478092, 'EX_inost_e': 0.0003025901718712, 'EX_k_e': 0.040345357510288, 'EX_leu__L_e': 0.0060633525478092, 'EX_lys__L_e': 0.0060352683974824, 'EX_met__L_e': 0.0015231048777535, 'EX_na1_e': 1.182431844892278, 'EX_ncam_e': 6.861455307431615e-05, 'EX_phe__L_e': 0.0030259017187121, 'EX_pi_e': 0.0069261713265553, 'EX_pnto__R_e': 0.0001268721859114, 'EX_pydxn_e': 0.0001468884350036, 'EX_pyr_e': 0.0075647542967804, 'EX_ribflv_e': 8.047612563543937e-06, 'EX_ser__L_e': 0.0030259017187121, 'EX_so4_e': 0.0061502065177923, 'EX_thm_e': 8.978936698136045e-05, 'EX_thr__L_e': 0.0060390896574679, 'EX_trp__L_e': 0.0005933140810336, 'EX_tyr__L_e': 0.0030091839143064, 'EX_val__L_e': 0.0060776658194141, 'EX_lnlnca_e': 2.295794861154339e-05, 'EX_lnlc_e': 2.295794861154339e-05}
+  lower_bound:          10.0
+  MAS_directionality:   forward
+  objective_function:   ATPM: atp_c + h2o_c --> adp_c + h_c + pi_c
+------------------------------------------------------------
+
+
+
+Top memory-using variables:
+          Variable  Size (bytes)  Size (MB)
+objective_function      47313576  45.121742
+            medium          4448   0.004242
+     notebook_name            80   0.000076
+   timestamp_start            72   0.000069
+MAS_directionality            56   0.000053
+         objective            56   0.000053
+       lower_bound            24   0.000023
+------------------------------------------------------------
+
+
+1. Running pFBA for the unconstrained WT model
+Error during pFBA for WT model. Applied constraints are likely too strict or the model is infeasible.
+
+
+
+
+
+
+1.3. Testing arginine synthesis in the unconstrained WT model
+Error during calculating arginine synthesis for WT model. Applied constraints are likely too strict or the model is infeasible.
+1.4. Calculate ATP yield for the unconstrained WT model under different conditions and sources.
+ATP yield from source 'EX_glc__D_e' under aerobic conditions: 0.00 ATP.
+NADH efficiency: 2.60 ATP per NADH molecule.
+FADH2 efficiency: 2.60 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_glc__D_e' under anaerobic conditions: 0.00 ATP.
+NADH efficiency: 2.00 ATP per NADH molecule.
+FADH2 efficiency: 2.00 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 22.24 ATP.
+NADH efficiency: 1.11 ATP per NADH molecule.
+FADH2 efficiency: 1.11 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 0.00 ATP.
+NADH efficiency: 2.74 ATP per NADH molecule.
+FADH2 efficiency: 2.74 ATP per FADH2 molecule.
+
+
+
+
+
+
+2. Running pFBA for the unconstrained KO model
+Error during pFBA for KO model. Applied constraints are likely too strict or the model is infeasible.
+
+
+
+
+
+
+2.3. Testing arginine synthesis in the unconstrained KO model
+Error during calculating arginine synthesis for KO model. Applied constraints are likely too strict or the model is infeasible.
+2.4. Calculate ATP yield for the unconstrained KO model under different conditions and sources.
+ATP yield from source 'EX_glc__D_e' under aerobic conditions: 0.00 ATP.
+NADH efficiency: 1.82 ATP per NADH molecule.
+FADH2 efficiency: 1.82 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_glc__D_e' under anaerobic conditions: 0.00 ATP.
+NADH efficiency: 2.00 ATP per NADH molecule.
+FADH2 efficiency: 2.00 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 39.41 ATP.
+NADH efficiency: 1.97 ATP per NADH molecule.
+FADH2 efficiency: 1.97 ATP per FADH2 molecule.
+
+
+ATP yield from source 'EX_hdca_e' under aerobic conditions: 0.00 ATP.
+NADH efficiency: 2.00 ATP per NADH molecule.
+FADH2 efficiency: 2.00 ATP per FADH2 molecule.
+
+
+
+
+
+
+3. Evaluating results for known biomarkers of MDH2 deficiency in the unconstrained models
+3.1. P-optimisation method
+Error evaluating biomarkers for MDH2 deficiency using P-optimisation method. Check the model structure or applied parameters.
+
+
+
+3.2. DE-optimisation method
+Error evaluating biomarkers for MDH2 deficiency using DE-optimisation method. Check the model structure or applied parameters.
+
+
+
+
+
+
+Finished running automation for 0047_TM_LB_=_ 10_MAS_forw_ATPM at 2025-11-29 14:32:22.
