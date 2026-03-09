@@ -1,0 +1,2 @@
+annotation_data.txt filter=lfs diff=lfs merge=lfs -text
+Recon3D/Data/stoichiometric_matrix.csv filter=lfs diff=lfs merge=lfs -text
