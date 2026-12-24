@@ -1,4 +1,4 @@
-# Challenges in modelling redox metabolism: lessons from MDH2 deficiency in genome-scale metabolic reconstructions
+# Challenges in modelling redox metabolism: lessons from a negative result for MDH2 deficiency in Recon3D
 This project is built up of the following files:
 - COBRApy model Recon3D.ipynb: Notebook that guides you through the steps taken to adapt Recon3D.
 - Notebook template.ipynb: Simplified notebook used to manually test different combinations of parameters for the model.
