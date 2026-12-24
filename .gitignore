@@ -17,10 +17,7 @@ Thumbs.db
 
 # Biomass reaction sheet 
 /Recon3D/Data/Biomass/Biomass_reaction.xlsx
-<<<<<<< HEAD
 
 # Visualisation exports from notebook runs
 /Recon3D/Data/Visualisation/**/*.html
 /Recon3D/Data/Visualisation/**/*.png
-=======
->>>>>>> 1f4dfe3347d4ac51a24c0332dc31a9da655cb8b7
